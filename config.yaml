@@ -1,0 +1,5 @@
+
+api_key: "YOUR_WEATHERAPI_KEY"
+city: "London"
+save_file: "weather_data.json"
+api_url: 'https://api.tomorrow.io/v4/weather/forecast?location=42.3478,-71.0466&apikey=uTeyZEJW28N0LKAsmQyQygbgciDHtHzt'
